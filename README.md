@@ -24,7 +24,7 @@
 ## Overview
 
 ScholarCite RAG is a retrieval-augmented generation system purpose-built
-for academic documents — research papers, textbook chapters, lecture
+for academic documents — research papers,textbook chapters, lecture
 notes. A user uploads a PDF and asks questions in natural language; the
 system retrieves the exact supporting passages, generates an answer
 strictly from that retrieved text, cites the precise page and section
